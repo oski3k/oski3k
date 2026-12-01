@@ -36,4 +36,4 @@ Friends sit next to each other and everyone scrolls alone. **Pyk** turns that in
 
 <sub>Off screen: triathlon training · drone footage · 3D printing</sub>
 
-<sub>[oskarsledz.com](https://oskarsledz.com) · [LinkedIn](https://www.linkedin.com/in/oskarsledz/) · [X](https://x.com/devoskarsledz) · [hello@oskarsledz.pl](mailto:hello@oskarsledz.pl)</sub>
+<sub>[oskarsledz.com](https://oskarsledz.com) · [LinkedIn](https://www.linkedin.com/in/oskarsledz/) · [X](https://x.com/devoskarsledz) · [hello@oskarsledz.com](mailto:hello@oskarsledz.com)</sub>
